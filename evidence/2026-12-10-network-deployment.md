@@ -45,6 +45,11 @@ Establish an isolated virtual network to support enterprise infrastructure and v
 
 Windows Firewall filtering inbound ICMP echo requests on the physical host.
 
+### Root cause
+
+Evidence supports host-side Windows Firewall
+filtering of inbound ICMPv4 echo requests.
+
 ### Proposed remediation
 
 Create a narrowly scoped inbound ICMPv4 firewall rule restricted to the lab subnet and VMware VMnet2 interface.
@@ -60,3 +65,27 @@ Pending successful connectivity test following remediation.
 - Distinguish Layer 2 connectivity from Layer 3 connectivity.
 - Prefer narrowly scoped firewall exceptions over disabling security controls.
 - Document remediation and rollback procedures.
+
+### Root cause issue 2
+
+Evidence supports host-side Windows Firewall
+filtering of inbound ICMPv4 echo requests.
+
+### Remediation
+
+Implemented a scoped inbound firewall rule
+restricted to the VMnet2 interface and lab subnet.
+
+### Validation issue 2
+
+- Source: DC01 (10.50.10.10)
+- Destination: VMware host (10.50.10.1)
+- Packets sent: 4
+- Packets received: 4
+- Packet loss: 0%
+- Status: Resolved
+
+### Security impact
+
+Windows Firewall remains enabled.
+No unrestricted inbound access was introduced.
