@@ -16,6 +16,19 @@ This project demonstrates the design, implementation, operation, and continuous 
 - Validate remediation through technical evidence.
 - Communicate organizational risk through measurable security metrics.
 
+## Engineering Philosophy
+
+- **Capability over vendor:** Design solutions around security outcomes rather than specific commercial products.
+- **Modularity:** Build components that can be independently maintained, tested, and replaced.
+- **Interoperability:** Prefer open standards, documented APIs, and portable data formats.
+- **Separation of concerns:** Keep business logic independent from vendor-specific integrations.
+- **Automation first:** Automate repetitive tasks where doing so is safe and measurable.
+- **Secure by design:** Incorporate least privilege, defense in depth, and secure defaults.
+- **Evidence-driven engineering:** Verify controls and remediation rather than assuming effectiveness.
+- **Human accountability:** Maintain appropriate human oversight of automated security decisions.
+- **Portability:** Avoid unnecessary dependencies and vendor lock-in.
+- **Continuous improvement:** Capture lessons learned as reusable knowledge, tooling, and documentation.
+
 ## Engineering Domains
 
 ### Vulnerability Management
